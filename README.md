@@ -60,7 +60,7 @@ $\color{#88612e}\text{whatever}$ $\color{#A37F48}\text{chars I}$ $\color{#BC9D64
 <img width="248" height="232" alt="pony-town-Bryan @school,dniuid,c+h enc-dance-4-blinking-padded-16x" src="https://github.com/user-attachments/assets/51de9642-1bed-4863-8932-14b2803c0660" /> <br>
 </details>
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=ingridhavs&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=bc9d64&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=ingridhavs&redirect=true)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=ingridhavs&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=bc9d64&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=ingridhavs&redirect=true) <br>
 [![color my tree](<img width="200" height="200" alt="Untitled2_20261130170711" src="https://github.com/user-attachments/assets/b29237bc-be80-44eb-bcf4-80ffb33f4696" />
 )](https://colormytree.me/2026/01KBX9S51EEJEPE0FC5GEP54MF) <br>
 
