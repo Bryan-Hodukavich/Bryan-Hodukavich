@@ -11,7 +11,7 @@ $\color{#88612e}\text{Hii, so}$ $\color{#A37F48}\text{uhh}$ $\color{#BC9D64}\tex
 $\color{#88612e}\text{whatever}$ $\color{#A37F48}\text{chars I}$ $\color{#BC9D64}\text{cos the}$ $\color{#A37F48}\text{most on PT}$ $\color{#88612e}\text{idm, ok?}$
 <br>
 <details>
-  <summary>$\color{#88612e}\text{BYI}$</summary>
+  <summary>$\color{#bc9d64}\text{BYI}$</summary>
     <details>
       <summary>$\color{#88612e}\text{About}$ $\color{#A37F48}\text{Me}$</summary>
       $\color{#88612e}\text{-}$ $\color{#A37F48}\text{Im}$ $\color{#BC9D64}\text{18}$ $\color{#A37F48}\text{years}$ $\color{#88612e}\text{old}$ <br>
@@ -62,7 +62,7 @@ $\color{#88612e}\text{whatever}$ $\color{#A37F48}\text{chars I}$ $\color{#BC9D64
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=ingridhavs&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=bc9d64&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=ingridhavs&redirect=true) <br>
 
-$\color{#88612e}\text{click on}$ $\color{#A37F48}\text{the image}$ $\color{#BC9D64}\text{under for}$ $\color{#A37F48}\text{color my}$ $\color{#88612e}\text{tree link}$<br>
+$\color{#88612e}\text{Click on}$ $\color{#A37F48}\text{the image}$ $\color{#BC9D64}\text{under for}$ $\color{#A37F48}\text{color my}$ $\color{#88612e}\text{tree link}$<br>
 
 [<img src=https://64.media.tumblr.com/498248011d903628891fff0f002ed575/f699a26a891c8084-1a/s540x810/63bf22c33bef99a4d7431632c7b5bf202886d1b0.pnj alt="Descriptive text" width="200">](https://colormytree.me/2026/01KBX9S51EEJEPE0FC5GEP54MF)<br>
 
